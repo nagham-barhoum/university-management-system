@@ -1,0 +1,5280 @@
+{
+    "openapi": "3.0.0",
+    "info": {
+        "title": "Akwad Api",
+        "description": "Akwad company project",
+        "version": "1.0.0"
+    },
+    "paths": {
+        "/api/acceptance-channel/getAll": {
+            "get": {
+                "tags": [
+                    "Acceptance Channels"
+                ],
+                "summary": "getAll channel's info",
+                "operationId": "33ea0b7265d9da5e0c8b104d8a70d490",
+                "parameters": [
+                    {
+                        "name": "page_number",
+                        "in": "query",
+                        "description": "page number",
+                        "required": false,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    },
+                    {
+                        "name": "is_all",
+                        "in": "query",
+                        "description": "if yoy want all records",
+                        "required": false,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/acceptance-channel/store": {
+            "post": {
+                "tags": [
+                    "Acceptance Channels"
+                ],
+                "summary": "add new Acceptance Channel ",
+                "operationId": "ef91b89432749a4732f466369f20e9d3",
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "multipart/form-data": {
+                            "schema": {
+                                "$ref": "#/components/schemas/AcceptanceChannelsInfo"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/acceptance-channel/get/{id}": {
+            "get": {
+                "tags": [
+                    "Acceptance Channels"
+                ],
+                "summary": "git Acceptance Channels's info",
+                "operationId": "3da36ffee83d0ef908b36cfdbc6851e6",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "description": "the ID of user",
+                        "required": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/acceptance-channel/update/{id}": {
+            "post": {
+                "tags": [
+                    "Acceptance Channels"
+                ],
+                "summary": "update Acceptance Channels's info",
+                "operationId": "51a981f8824e366eddff27c7701ffcd8",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "description": "the ID of user",
+                        "required": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "multipart/form-data": {
+                            "schema": {
+                                "$ref": "#/components/schemas/AcceptanceChannelsInfo"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/acceptance-channel/delete/{id}": {
+            "post": {
+                "tags": [
+                    "Acceptance Channels"
+                ],
+                "summary": "delete Acceptance Channel's info",
+                "operationId": "efe708cd33808914cf815c6cf33a56cf",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "description": "the ID of user",
+                        "required": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/auth/login": {
+            "post": {
+                "tags": [
+                    "Auth"
+                ],
+                "summary": "login to your account",
+                "operationId": "8dcb70df1020986038d098cc08d05dae",
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "application/x-www-form-urlencoded": {
+                            "schema": {
+                                "$ref": "#/components/schemas/Login"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "Login successful",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "unSuccess"
+                    }
+                }
+            }
+        },
+        "/api/auth/me": {
+            "get": {
+                "tags": [
+                    "Auth"
+                ],
+                "summary": "Get user details",
+                "operationId": "b9abb1a7a74670a19c215c2c133f14d8",
+                "responses": {
+                    "200": {
+                        "description": "User details retrieved successfully",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "Unauthorized access",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/auth/logout": {
+            "post": {
+                "tags": [
+                    "Auth"
+                ],
+                "summary": "logout",
+                "operationId": "69281b12abb272c76871f19cb17ca563",
+                "responses": {
+                    "200": {
+                        "description": "logged out",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "Unauthorized access",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/auth/change-password": {
+            "post": {
+                "tags": [
+                    "Auth"
+                ],
+                "summary": "update user's password",
+                "operationId": "08c9518b6810698f562d5e627d58ba9e",
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "multipart/form-data": {
+                            "schema": {
+                                "$ref": "#/components/schemas/changePassword"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/auth/update-info": {
+            "post": {
+                "tags": [
+                    "Auth"
+                ],
+                "summary": "update user's info",
+                "operationId": "72566bedaaebab5d555e34450b65ca6d",
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "multipart/form-data": {
+                            "schema": {
+                                "$ref": "#/components/schemas/UpdateInfo"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/auth/refresh": {
+            "post": {
+                "tags": [
+                    "Auth"
+                ],
+                "summary": "refresh",
+                "operationId": "b2eae7a8032954d25b46c7ec6f489c68",
+                "responses": {
+                    "200": {
+                        "description": "refreshed",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "Unauthorized access",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/college/getAll": {
+            "get": {
+                "tags": [
+                    "Colleges"
+                ],
+                "summary": "getAll college's info",
+                "operationId": "653265476fbfb0e89e532f5ea9c6a80f",
+                "parameters": [
+                    {
+                        "name": "page_number",
+                        "in": "query",
+                        "description": "page number",
+                        "required": false,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    },
+                    {
+                        "name": "is_all",
+                        "in": "query",
+                        "description": "if yoy want all records",
+                        "required": false,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/college/store": {
+            "post": {
+                "tags": [
+                    "Colleges"
+                ],
+                "summary": "add new college ",
+                "operationId": "652de5dd62cc04f835486076c801393b",
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "multipart/form-data": {
+                            "schema": {
+                                "$ref": "#/components/schemas/CollegeInfo"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/college/get/{id}": {
+            "get": {
+                "tags": [
+                    "Colleges"
+                ],
+                "summary": "git college's info",
+                "operationId": "b572e8c3d57f4842d9189d37e20907cc",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "description": "the ID of user",
+                        "required": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/college/getDepByCollage/{id}": {
+            "get": {
+                "tags": [
+                    "Colleges"
+                ],
+                "summary": "git departments's info",
+                "operationId": "f87908a03abed1832feb35e77d159a9c",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "description": "the ID of collage",
+                        "required": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/college/update/{id}": {
+            "post": {
+                "tags": [
+                    "Colleges"
+                ],
+                "summary": "update college's info",
+                "operationId": "f66757fe054de7ca441e758d7d664c24",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "description": "the ID of user",
+                        "required": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "multipart/form-data": {
+                            "schema": {
+                                "$ref": "#/components/schemas/CollegeInfo"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/college/delete/{id}": {
+            "post": {
+                "tags": [
+                    "Colleges"
+                ],
+                "summary": "delete college's info",
+                "operationId": "e4f2605ab12b56c20a8fcabcf29d193e",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "description": "the ID of user",
+                        "required": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/command/getAll": {
+            "get": {
+                "tags": [
+                    "Commands"
+                ],
+                "summary": "getAll Command's info",
+                "operationId": "1e1e7cf863f53d442330f470e0ac914c",
+                "parameters": [
+                    {
+                        "name": "page_number",
+                        "in": "query",
+                        "description": "page number",
+                        "required": false,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    },
+                    {
+                        "name": "number",
+                        "in": "query",
+                        "required": false,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    },
+                    {
+                        "name": "date",
+                        "in": "query",
+                        "description": "Y-m-d",
+                        "required": false,
+                        "schema": {
+                            "type": "string"
+                        }
+                    },
+                    {
+                        "name": "type",
+                        "in": "query",
+                        "required": false,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/command/store": {
+            "post": {
+                "tags": [
+                    "Commands"
+                ],
+                "summary": "add new Command ",
+                "operationId": "89775fcae8a9ac7aa721790ff54c672f",
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/CommandInfo"
+                            }
+                        },
+                        "multipart/form-data": {
+                            "schema": {
+                                "$ref": "#/components/schemas/CommandInfo"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/command/update-file/{id}": {
+            "post": {
+                "tags": [
+                    "Commands"
+                ],
+                "summary": "update file command's info",
+                "operationId": "cd6846ee166a0553d66e410efc681f2c",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "description": "the ID of command",
+                        "required": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "multipart/form-data": {
+                            "schema": {
+                                "$ref": "#/components/schemas/UpdateFileCommandInfo"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/command/get/{id}": {
+            "get": {
+                "tags": [
+                    "Commands"
+                ],
+                "summary": "git Command's info",
+                "operationId": "3b0e60021ec4570693f363adef37120a",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "description": "the ID of user",
+                        "required": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/command/update/{id}": {
+            "post": {
+                "tags": [
+                    "Commands"
+                ],
+                "summary": "update Command's info",
+                "operationId": "191dbd9c418ace458b950cc58ec1c973",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "description": "the ID of user",
+                        "required": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/CommandInfo"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/command/check-student": {
+            "post": {
+                "tags": [
+                    "Commands"
+                ],
+                "summary": "check student for add it to Command",
+                "operationId": "1032472bbde6f4ac70c7eb4dff766871",
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/CheckStudentInfo"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/command/delete/{id}": {
+            "post": {
+                "tags": [
+                    "Commands"
+                ],
+                "summary": "delete Command's info",
+                "operationId": "3a3895b1b043e7e34aac66852d4f3185",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "description": "the ID of user",
+                        "required": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/command/destroy/{id}": {
+            "post": {
+                "tags": [
+                    "Commands"
+                ],
+                "summary": "destroy Command's info",
+                "operationId": "cbeb6cf3fd808ef17f6cb500604ccf15",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "description": "the ID of user",
+                        "required": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/command/list-trashed": {
+            "get": {
+                "tags": [
+                    "Commands"
+                ],
+                "summary": "listTrashed Command's info",
+                "operationId": "0d3eb935f397479df9fb0284a9f032fb",
+                "parameters": [
+                    {
+                        "name": "page_number",
+                        "in": "query",
+                        "description": "page number",
+                        "required": false,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    },
+                    {
+                        "name": "per_page",
+                        "in": "query",
+                        "description": "number models in the page",
+                        "required": false,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/command/restore/{id}": {
+            "post": {
+                "tags": [
+                    "Commands"
+                ],
+                "summary": "restore Command's info",
+                "operationId": "57eb3e5dbc0f4fe71c5f84d479a9cda3",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "description": "the ID of user",
+                        "required": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/department/getAll": {
+            "get": {
+                "tags": [
+                    "Departments"
+                ],
+                "summary": "getAll departments's info",
+                "operationId": "dd9fb37f445ba54812984b0ed1377a5d",
+                "parameters": [
+                    {
+                        "name": "page_number",
+                        "in": "query",
+                        "description": "page number",
+                        "required": false,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    },
+                    {
+                        "name": "is_all",
+                        "in": "query",
+                        "description": "if yoy want all records",
+                        "required": false,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/department/store": {
+            "post": {
+                "tags": [
+                    "Departments"
+                ],
+                "summary": "add new departments ",
+                "operationId": "30713a53753cfc5292c401fc62be9599",
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "multipart/form-data": {
+                            "schema": {
+                                "$ref": "#/components/schemas/DepartmentInfo"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/department/get/{id}": {
+            "get": {
+                "tags": [
+                    "Departments"
+                ],
+                "summary": "git departments's info",
+                "operationId": "c52bab7ee0d5b655b32a4686409af010",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "description": "the ID of user",
+                        "required": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/department/update/{id}": {
+            "post": {
+                "tags": [
+                    "Departments"
+                ],
+                "summary": "update departments's info",
+                "operationId": "a00afc74f505e44ce9640411327dfe13",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "description": "the ID of user",
+                        "required": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "multipart/form-data": {
+                            "schema": {
+                                "$ref": "#/components/schemas/DepartmentInfo"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/department/delete/{id}": {
+            "post": {
+                "tags": [
+                    "Departments"
+                ],
+                "summary": "delete departments's info",
+                "operationId": "ce2de62423657aa4c41bf63960dd7256",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "description": "the ID of user",
+                        "required": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/discussion-committees/getAll": {
+            "get": {
+                "tags": [
+                    "DiscussionCommittees"
+                ],
+                "summary": "getAll discussion-committees's info",
+                "operationId": "dfe4f13c50031622d8422a6f8038522e",
+                "parameters": [
+                    {
+                        "name": "page_number",
+                        "in": "query",
+                        "description": "page number",
+                        "required": false,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    },
+                    {
+                        "name": "is_all",
+                        "in": "query",
+                        "description": "if yoy want all records",
+                        "required": false,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/discussion-committees/store": {
+            "post": {
+                "tags": [
+                    "DiscussionCommittees"
+                ],
+                "summary": "add new member ",
+                "operationId": "e343e8e9425d2c2a88aeb12422dd7963",
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "multipart/form-data": {
+                            "schema": {
+                                "$ref": "#/components/schemas/DiscussionCommitteesInfo"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/discussion-committees/get/{id}": {
+            "get": {
+                "tags": [
+                    "DiscussionCommittees"
+                ],
+                "summary": "git college's info",
+                "operationId": "e58cd93f13ef876d0ac6dad2a0cdec2c",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "description": "the ID of model",
+                        "required": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/discussion-committees/update/{id}": {
+            "post": {
+                "tags": [
+                    "DiscussionCommittees"
+                ],
+                "summary": "update discussion-committees's info",
+                "operationId": "bab24187bde5cfeab3778acd9f0c9310",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "description": "the ID of model",
+                        "required": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "multipart/form-data": {
+                            "schema": {
+                                "$ref": "#/components/schemas/DiscussionCommitteesInfo"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/discussion-committees/delete/{id}": {
+            "post": {
+                "tags": [
+                    "DiscussionCommittees"
+                ],
+                "summary": "delete discussion-committees's info",
+                "operationId": "d8da7a523b834f9e4ec38e716b125bf9",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "description": "the ID of discussion-committees",
+                        "required": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/precise-specialty/getAll": {
+            "get": {
+                "tags": [
+                    "Precise Specialties"
+                ],
+                "summary": "getAll precise Specialty's info",
+                "operationId": "9bfb14b27274ee39f83e8e529a33f62e",
+                "parameters": [
+                    {
+                        "name": "page_number",
+                        "in": "query",
+                        "description": "page number",
+                        "required": false,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    },
+                    {
+                        "name": "is_all",
+                        "in": "query",
+                        "description": "if yoy want all records",
+                        "required": false,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/precise-specialty/store": {
+            "post": {
+                "tags": [
+                    "Precise Specialties"
+                ],
+                "summary": "add new precise Specialty ",
+                "operationId": "f654960a11e10e1d036d67524f3aa51a",
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "multipart/form-data": {
+                            "schema": {
+                                "$ref": "#/components/schemas/SpecialtyInfo"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/precise-specialty/get/{id}": {
+            "get": {
+                "tags": [
+                    "Precise Specialties"
+                ],
+                "summary": "git precise Specialty's info",
+                "operationId": "d4235aa0ba059e095cf025859403978e",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "description": "the ID of user",
+                        "required": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/precise-specialty/update/{id}": {
+            "post": {
+                "tags": [
+                    "Precise Specialties"
+                ],
+                "summary": "update precise Specialty's info",
+                "operationId": "b5b0d4afa1bf600bb98b9b91e6ff4886",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "description": "the ID of user",
+                        "required": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "multipart/form-data": {
+                            "schema": {
+                                "$ref": "#/components/schemas/SpecialtyInfo"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/precise-specialty/delete/{id}": {
+            "post": {
+                "tags": [
+                    "Precise Specialties"
+                ],
+                "summary": "delete precise Specialty's info",
+                "operationId": "cd5ba2bd5dd07b1a43943deeb96d0922",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "description": "the ID of user",
+                        "required": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/program/enums": {
+            "get": {
+                "tags": [
+                    "Programs"
+                ],
+                "summary": "git programs info",
+                "operationId": "409fc7dbcd7a4db764608dd21fe4871e",
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthriezed",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/public-specialty/getAll": {
+            "get": {
+                "tags": [
+                    "Public Specialties"
+                ],
+                "summary": "getAll public Specialty's info",
+                "operationId": "9734657bc45e6b5382b46dd087c32733",
+                "parameters": [
+                    {
+                        "name": "page_number",
+                        "in": "query",
+                        "description": "page number",
+                        "required": false,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    },
+                    {
+                        "name": "is_all",
+                        "in": "query",
+                        "description": "if yoy want all records",
+                        "required": false,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/public-specialty/store": {
+            "post": {
+                "tags": [
+                    "Public Specialties"
+                ],
+                "summary": "add new public Specialty ",
+                "operationId": "e93e2449762df4ff5bb830e23de4dc04",
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "multipart/form-data": {
+                            "schema": {
+                                "$ref": "#/components/schemas/SpecialtyInfo"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/public-specialty/get/{id}": {
+            "get": {
+                "tags": [
+                    "Public Specialties"
+                ],
+                "summary": "git public Specialty's info",
+                "operationId": "3901408ea8fad44648d7d9ce8c3019b6",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "description": "the ID of user",
+                        "required": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/public-specialty/update/{id}": {
+            "post": {
+                "tags": [
+                    "Public Specialties"
+                ],
+                "summary": "update public Specialty's info",
+                "operationId": "309e94de59aca5d58378660b474c8e4a",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "description": "the ID of user",
+                        "required": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "multipart/form-data": {
+                            "schema": {
+                                "$ref": "#/components/schemas/SpecialtyInfo"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/public-specialty/delete/{id}": {
+            "post": {
+                "tags": [
+                    "Public Specialties"
+                ],
+                "summary": "delete public Specialty's info",
+                "operationId": "12455e23413988383b26e75e314d293d",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "description": "the ID of user",
+                        "required": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/student/getAll": {
+            "get": {
+                "tags": [
+                    "Students"
+                ],
+                "summary": "getAll student's info",
+                "operationId": "13e73c90f3d84e2ae48f269e32701294",
+                "parameters": [
+                    {
+                        "name": "page_number",
+                        "in": "query",
+                        "description": "page number",
+                        "required": false,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    },
+                    {
+                        "name": "is_all",
+                        "in": "query",
+                        "description": "if yoy want all records",
+                        "required": false,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    },
+                    {
+                        "name": "phase",
+                        "in": "query",
+                        "description": "RESEARCH=1,PREPARATORY=0",
+                        "required": false,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    },
+                    {
+                        "name": "study_program",
+                        "in": "query",
+                        "description": "DOCTORATE = 0 , MASTER =1 ,HIGHER_DIPLOMA =2",
+                        "required": false,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    },
+                    {
+                        "name": "acceptance_channel_id",
+                        "in": "query",
+                        "required": false,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    },
+                    {
+                        "name": "public_specialties_id",
+                        "in": "query",
+                        "required": false,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    },
+                    {
+                        "name": "precise_specialties_id",
+                        "in": "query",
+                        "required": false,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    },
+                    {
+                        "name": "college_id",
+                        "in": "query",
+                        "required": false,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    },
+                    {
+                        "name": "department_id",
+                        "in": "query",
+                        "required": false,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    },
+                    {
+                        "name": "key",
+                        "in": "query",
+                        "description": "key search",
+                        "required": false,
+                        "schema": {
+                            "type": "string"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/student/list-trashed": {
+            "get": {
+                "tags": [
+                    "Students"
+                ],
+                "summary": "listTrashed Student's info",
+                "operationId": "05baacd8ef73ef24d42cb819bc0a329a",
+                "parameters": [
+                    {
+                        "name": "page_number",
+                        "in": "query",
+                        "description": "page number",
+                        "required": false,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    },
+                    {
+                        "name": "per_page",
+                        "in": "query",
+                        "description": "number models in the page",
+                        "required": false,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/student/store": {
+            "post": {
+                "tags": [
+                    "Students"
+                ],
+                "summary": "add new student ",
+                "operationId": "944ba934d081aec2b94cf866bbd9711f",
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/AddStudentInfo"
+                            }
+                        },
+                        "multipart/form-data": {
+                            "schema": {
+                                "$ref": "#/components/schemas/AddStudentInfo"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/student/get/{id}": {
+            "get": {
+                "tags": [
+                    "Students"
+                ],
+                "summary": "git student's info",
+                "operationId": "f055766bb396dea9aa9d04ca856e72ca",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "description": "the ID of user",
+                        "required": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/student/update/{id}": {
+            "post": {
+                "tags": [
+                    "Students"
+                ],
+                "summary": "update student's info",
+                "operationId": "32fe58ae7e5fbb3dc7704b97672b6445",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "description": "the ID of user",
+                        "required": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/UpdateStudentInfo"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/student/delete/{id}": {
+            "post": {
+                "tags": [
+                    "Students"
+                ],
+                "summary": "delete student's info",
+                "operationId": "8622679e81bba031cdbb3c0647d69566",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "description": "the ID of user",
+                        "required": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/student/destroy/{id}": {
+            "post": {
+                "tags": [
+                    "Students"
+                ],
+                "summary": "destroy student's info",
+                "operationId": "6b9dabd98a1ce469bc57ffbb8130fa51",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "description": "the ID of user",
+                        "required": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/student/restore/{id}": {
+            "post": {
+                "tags": [
+                    "Students"
+                ],
+                "summary": "restore Student's info",
+                "operationId": "3bc41eb65a4ef8834057dcc9d72c4704",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "description": "the ID of user",
+                        "required": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/user/getAll": {
+            "get": {
+                "tags": [
+                    "Users"
+                ],
+                "summary": "getAll user's info",
+                "operationId": "9bc36b32f29634dcddaf2e0f85e16278",
+                "parameters": [
+                    {
+                        "name": "page_number",
+                        "in": "query",
+                        "description": "page number",
+                        "required": false,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/user/store": {
+            "post": {
+                "tags": [
+                    "Users"
+                ],
+                "summary": "store user's info",
+                "operationId": "6f01931881ca1429cecfd4951e6dfcba",
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "multipart/form-data": {
+                            "schema": {
+                                "$ref": "#/components/schemas/StoreUsers"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/user/get/{id}": {
+            "get": {
+                "tags": [
+                    "Users"
+                ],
+                "summary": "git user's info",
+                "operationId": "f391e68e1e14b8a334641295379e48fc",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "description": "the ID of user",
+                        "required": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/user/update/{id}": {
+            "post": {
+                "tags": [
+                    "Users"
+                ],
+                "summary": "update user's info",
+                "operationId": "0a6f505f15547f3dfd4a447177cd1e57",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "description": "the ID of user",
+                        "required": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/UpdateUsers"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/user/delete/{id}": {
+            "post": {
+                "tags": [
+                    "Users"
+                ],
+                "summary": "delete user's info",
+                "operationId": "760a3668e8ca50693443abf425d51d84",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "description": "the ID of user",
+                        "required": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/user/destroy/{id}": {
+            "post": {
+                "tags": [
+                    "Users"
+                ],
+                "summary": "destroy User's info",
+                "operationId": "c61f08ab441773cb48ea8d591eb3149f",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "description": "the ID of user",
+                        "required": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/user/list-trashed": {
+            "get": {
+                "tags": [
+                    "Users"
+                ],
+                "summary": "listTrashed User's info",
+                "operationId": "f41eb891410b4400c88093ee41a19922",
+                "parameters": [
+                    {
+                        "name": "page_number",
+                        "in": "query",
+                        "description": "page number",
+                        "required": false,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    },
+                    {
+                        "name": "per_page",
+                        "in": "query",
+                        "description": "number models in the page",
+                        "required": false,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        },
+        "/api/user/restore/{id}": {
+            "post": {
+                "tags": [
+                    "Users"
+                ],
+                "summary": "restore User's info",
+                "operationId": "df30e018c5b6c44c3ee6dd001d4c58bd",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "description": "the ID of user",
+                        "required": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "unAuthorized",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "not Success",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "500": {
+                        "description": "server error",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "user": []
+                    }
+                ]
+            }
+        }
+    },
+    "components": {
+        "schemas": {
+            "Login": {
+                "title": "Login",
+                "required": [
+                    "email",
+                    "password"
+                ],
+                "properties": {
+                    "email": {
+                        "description": "your email",
+                        "type": "string",
+                        "example": "support@akwad.com"
+                    },
+                    "password": {
+                        "description": "your password",
+                        "type": "password",
+                        "example": "12345678"
+                    }
+                },
+                "type": "object"
+            },
+            "Register": {
+                "title": "Register",
+                "required": [
+                    "email",
+                    "phone",
+                    "password",
+                    "first_name",
+                    "last_name",
+                    "region_id"
+                ],
+                "properties": {
+                    "first_name": {
+                        "description": "your first name",
+                        "type": "string"
+                    },
+                    "last_name": {
+                        "description": "your last name",
+                        "type": "string"
+                    },
+                    "region_id": {
+                        "description": "region_id",
+                        "type": "integer"
+                    },
+                    "email": {
+                        "description": "your email",
+                        "type": "email"
+                    },
+                    "password": {
+                        "description": "your password",
+                        "type": "password"
+                    },
+                    "phone": {
+                        "description": "your phone number",
+                        "type": "integer"
+                    },
+                    "subscription_id": {
+                        "description": "select one subscription",
+                        "type": "integer"
+                    },
+                    "sub_year": {
+                        "description": "how much year to subscription",
+                        "type": "integer"
+                    }
+                },
+                "type": "object"
+            },
+            "UpdateInfo": {
+                "title": "Store new User",
+                "description": "store new user",
+                "required": [
+                    "name",
+                    "phone",
+                    "email"
+                ],
+                "properties": {
+                    "name": {
+                        "type": "string"
+                    },
+                    "phone": {
+                        "type": "string"
+                    },
+                    "email": {
+                        "type": "string"
+                    }
+                },
+                "type": "object"
+            },
+            "changePassword": {
+                "title": "change Password",
+                "description": "change password",
+                "properties": {
+                    "old_password": {
+                        "description": "old password",
+                        "type": "string"
+                    },
+                    "new_password": {
+                        "description": "new password",
+                        "type": "string"
+                    },
+                    "new_password_confirmation": {
+                        "description": "new password confirmation",
+                        "type": "string"
+                    }
+                },
+                "type": "object"
+            },
+            "SpecialtyInfo": {
+                "title": "Specialty Info",
+                "description": "store new Specialty information",
+                "required": [
+                    "name"
+                ],
+                "properties": {
+                    "name": {
+                        "type": "string"
+                    },
+                    "description": {
+                        "type": "string"
+                    }
+                },
+                "type": "object"
+            },
+            "AcceptanceChannelsInfo": {
+                "title": "Acceptance Channels Info",
+                "description": "store new Acceptance Channel information",
+                "required": [
+                    "name"
+                ],
+                "properties": {
+                    "name": {
+                        "type": "string"
+                    },
+                    "description": {
+                        "type": "string"
+                    }
+                },
+                "type": "object"
+            },
+            "CollegeInfo": {
+                "title": "College Info",
+                "description": "store new college information",
+                "required": [
+                    "name"
+                ],
+                "properties": {
+                    "name": {
+                        "type": "string"
+                    },
+                    "description": {
+                        "type": "string"
+                    },
+                    "image": {
+                        "type": "file"
+                    }
+                },
+                "type": "object"
+            },
+            "CheckStudentInfo": {
+                "title": "Check Student",
+                "description": "check Student Info information",
+                "required": [
+                    "command_type",
+                    "student_id"
+                ],
+                "properties": {
+                    "command_type": {
+                        "type": "integer",
+                        "example": 3
+                    },
+                    "student_id": {
+                        "type": "string",
+                        "example": 1
+                    },
+                    "period": {
+                        "type": "integer",
+                        "example": 1
+                    }
+                },
+                "type": "object"
+            },
+            "CommandInfo": {
+                "title": "Command Info",
+                "description": "store new Command information",
+                "required": [
+                    "number",
+                    "date",
+                    "type",
+                    "studentsInfo"
+                ],
+                "properties": {
+                    "number": {
+                        "type": "integer"
+                    },
+                    "date": {
+                        "type": "string"
+                    },
+                    "type": {
+                        "description": "Decision_to_Acceptance  = 0 // امر جامعي بالقبول Decision_to_proceed  = 1   // امر جامعي بالمباشرة Decision_to_First_extension = 2 // امر جامعي بالتمديد الاول Decision_to_Second_extension = 3 ; // امر جامعي بالتمديد الثاني Decision_to_extend_the_exceptional = 4 ; //امر التمديد  الاستثنائي Decision_to_postpone  = 5 ; // امر جامعي بالتأجيل Decision_to_end_the_relationship = 6 ; // امر جامعي بانهاء العلاقه Decision_to_return_from_ending_the_relationship = 7 ; // امرجامعي بالعودة من انهاء العلاقة Administrative_decision_for_discussion = 8 ; // امر الاداري الخاص بالمناقشة Decision_to_deliver_the_discussion_letter = 9 ; // امر بتسليم الرسالة Decision_granting_the_certificate = 10 ; // امر بمنح الشهادة Decision_on_academic_leave = 11 ; // امر بالاجازة الدراسية Decision_to_Extend_the_First_Semester_Break = 12 ; // امر بتمديد اول للاجازة الدراسية Decision_to_Extend_the_Second_Semester_Break = 13 ; // امر بالتمديد الثاني للاجازة الدراسية Book_of_the_Authority_for_the_Care_of_Persons_with_Special_Needs = 14 ",
+                        "type": "integer"
+                    },
+                    "start_date": {
+                        "type": "string"
+                    },
+                    "postponement_year": {
+                        "type": "string"
+                    },
+                    "end_relationship": {
+                        "type": "string"
+                    },
+                    "back_from_end_relationship": {
+                        "type": "string"
+                    },
+                    "back_year": {
+                        "type": "string"
+                    },
+                    "discussion_year": {
+                        "type": "string"
+                    },
+                    "discussion_Committee": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/DiscussionMemberInfo"
+                        }
+                    },
+                    "studentsInfo": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/StudentArrayInfo"
+                        }
+                    },
+                    "file": {
+                        "description": "file pdf o image",
+                        "type": "file"
+                    }
+                },
+                "type": "object"
+            },
+            "DiscussionMemberInfo": {
+                "title": "Discussion Member Info",
+                "description": "store new Array information",
+                "required": [
+                    "member_id",
+                    "specialty",
+                    "member_type"
+                ],
+                "properties": {
+                    "member_id": {
+                        "type": "integer"
+                    },
+                    "specialty": {
+                        "type": "string"
+                    },
+                    "member_type": {
+                        "type": "string"
+                    }
+                },
+                "type": "object"
+            },
+            "StudentArrayInfo": {
+                "title": "Student Object Info",
+                "description": "store new Array information",
+                "required": [
+                    "id"
+                ],
+                "properties": {
+                    "id": {
+                        "type": "integer",
+                        "example": 1
+                    },
+                    "period_from": {
+                        "type": "string"
+                    },
+                    "period_to": {
+                        "type": "string"
+                    },
+                    "first_supervisor_name": {
+                        "type": "string"
+                    },
+                    "co_supervisor_name": {
+                        "type": "string"
+                    },
+                    "project_name_ar": {
+                        "type": "string"
+                    },
+                    "project_name_an": {
+                        "type": "string"
+                    }
+                },
+                "type": "object"
+            },
+            "UpdateFileCommandInfo": {
+                "title": "File",
+                "properties": {
+                    "file": {
+                        "description": "command  file ",
+                        "type": "file"
+                    }
+                },
+                "type": "object"
+            },
+            "DepartmentInfo": {
+                "title": "Department Info",
+                "description": "store new department information",
+                "required": [
+                    "name"
+                ],
+                "properties": {
+                    "name": {
+                        "type": "string"
+                    },
+                    "description": {
+                        "type": "string"
+                    },
+                    "college_id": {
+                        "type": "integer"
+                    },
+                    "image": {
+                        "type": "file"
+                    }
+                },
+                "type": "object"
+            },
+            "DiscussionCommitteesInfo": {
+                "title": "College Info",
+                "description": "store new college information",
+                "required": [
+                    "name",
+                    "specialty",
+                    "academic_title"
+                ],
+                "properties": {
+                    "name": {
+                        "type": "string"
+                    },
+                    "specialty": {
+                        "type": "string"
+                    },
+                    "academic_title": {
+                        "type": "string"
+                    },
+                    "image": {
+                        "type": "file"
+                    },
+                    "file": {
+                        "type": "file"
+                    }
+                },
+                "type": "object"
+            },
+            "AddStudentInfo": {
+                "title": "Student Info",
+                "description": "store new Student information",
+                "required": [
+                    "first_name",
+                    "second_name",
+                    "accepted_year",
+                    "third_name",
+                    "forth_name",
+                    "end_study_year",
+                    "start_study_year",
+                    "forth_name",
+                    "mother_name",
+                    "phone",
+                    "email",
+                    "address",
+                    "phase",
+                    "study_program",
+                    "birth_year",
+                    "country",
+                    "nationality"
+                ],
+                "properties": {
+                    "first_name": {
+                        "type": "string",
+                        "example": "amjad"
+                    },
+                    "second_name": {
+                        "type": "string",
+                        "example": "ahmad"
+                    },
+                    "third_name": {
+                        "type": "string",
+                        "example": "ali"
+                    },
+                    "fourth_name": {
+                        "type": "string",
+                        "example": "mohammad"
+                    },
+                    "mother_name": {
+                        "type": "string",
+                        "example": "lana"
+                    },
+                    "birth_year": {
+                        "type": "string",
+                        "example": "2001"
+                    },
+                    "email": {
+                        "type": "string",
+                        "example": "support@example.com"
+                    },
+                    "phone": {
+                        "type": "string",
+                        "example": "963999999999"
+                    },
+                    "country": {
+                        "type": "string",
+                        "example": "syria"
+                    },
+                    "nationality": {
+                        "type": "string",
+                        "example": "syrian"
+                    },
+                    "accepted_year": {
+                        "type": "string",
+                        "example": "2028-2024"
+                    },
+                    "phase": {
+                        "type": "integer",
+                        "example": "0"
+                    },
+                    "gender": {
+                        "description": "male = 0 , female =1",
+                        "type": "integer",
+                        "example": "0"
+                    },
+                    "study_program": {
+                        "description": "DOCTORATE = 0 , MASTER =1 ,HIGHER_DIPLOMA =2",
+                        "type": "integer",
+                        "example": "0"
+                    },
+                    "address": {
+                        "type": "string"
+                    },
+                    "acceptance_channel_id": {
+                        "type": "integer",
+                        "example": "1"
+                    },
+                    "public_specialties_id": {
+                        "type": "integer",
+                        "example": "1"
+                    },
+                    "precise_specialties_id": {
+                        "type": "integer",
+                        "example": "1"
+                    },
+                    "college_id": {
+                        "type": "integer",
+                        "example": "1"
+                    },
+                    "department_id": {
+                        "type": "integer",
+                        "example": "1"
+                    },
+                    "is_employee": {
+                        "type": "integer",
+                        "example": "0"
+                    },
+                    "department_employee": {
+                        "type": "string"
+                    },
+                    "notes": {
+                        "type": "string"
+                    },
+                    "image": {
+                        "description": "image profile",
+                        "type": "file"
+                    }
+                },
+                "type": "object"
+            },
+            "FilterStudentInfo": {
+                "title": "Student Filter",
+                "description": "Filter On Student information",
+                "properties": {
+                    "phase": {
+                        "description": "male = 0 , female =1",
+                        "type": "integer"
+                    },
+                    "study_program": {
+                        "description": "DOCTORATE = 0 , MASTER =1 ,HIGHER_DIPLOMA =2",
+                        "type": "integer"
+                    },
+                    "acceptance_channel_id": {
+                        "type": "integer"
+                    },
+                    "public_specialties_id": {
+                        "type": "integer"
+                    },
+                    "precise_specialties_id": {
+                        "type": "integer"
+                    },
+                    "college_id": {
+                        "type": "integer"
+                    },
+                    "department_id": {
+                        "type": "integer"
+                    }
+                },
+                "type": "object"
+            },
+            "UpdateImageStudentInfo": {
+                "title": "Image",
+                "properties": {
+                    "image": {
+                        "description": "student image",
+                        "type": "file"
+                    }
+                },
+                "type": "object"
+            },
+            "UpdateStudentInfo": {
+                "title": "Student Info",
+                "description": "update  Student information",
+                "required": [
+                    "first_name",
+                    "second_name",
+                    "third_name",
+                    "forth_name",
+                    "accepted_year",
+                    "mother_name",
+                    "phone",
+                    "email",
+                    "address",
+                    "phase",
+                    "study_program",
+                    "birth_year",
+                    "country",
+                    "nationality"
+                ],
+                "properties": {
+                    "first_name": {
+                        "type": "string",
+                        "example": "amjad"
+                    },
+                    "second_name": {
+                        "type": "string",
+                        "example": "ahmad"
+                    },
+                    "third_name": {
+                        "type": "string",
+                        "example": "ali"
+                    },
+                    "fourth_name": {
+                        "type": "string",
+                        "example": "mohammad"
+                    },
+                    "mother_name": {
+                        "type": "string",
+                        "example": "lana"
+                    },
+                    "birth_year": {
+                        "type": "string",
+                        "example": "2001"
+                    },
+                    "email": {
+                        "type": "string",
+                        "example": "support@example.com"
+                    },
+                    "phone": {
+                        "type": "string",
+                        "example": "963999999999"
+                    },
+                    "country": {
+                        "type": "string",
+                        "example": "syria"
+                    },
+                    "nationality": {
+                        "type": "string",
+                        "example": "syrian"
+                    },
+                    "accepted_year": {
+                        "type": "string",
+                        "example": "2028-2024"
+                    },
+                    "phase": {
+                        "description": "male = 0 , female =1",
+                        "type": "integer",
+                        "example": "0"
+                    },
+                    "study_program": {
+                        "description": "DOCTORATE = 0 , MASTER =1 ,HIGHER_DIPLOMA =2",
+                        "type": "integer",
+                        "example": "0"
+                    },
+                    "address": {
+                        "type": "string"
+                    },
+                    "acceptance_channel_id": {
+                        "type": "integer",
+                        "example": "1"
+                    },
+                    "public_specialties_id": {
+                        "type": "integer",
+                        "example": "1"
+                    },
+                    "precise_specialties_id": {
+                        "type": "integer",
+                        "example": "1"
+                    },
+                    "college_id": {
+                        "type": "integer",
+                        "example": "1"
+                    },
+                    "department_id": {
+                        "type": "integer",
+                        "example": "1"
+                    },
+                    "is_employee": {
+                        "type": "integer",
+                        "example": "0"
+                    },
+                    "department_employee": {
+                        "type": "string"
+                    },
+                    "notes": {
+                        "type": "string"
+                    },
+                    "image": {
+                        "description": "image profile",
+                        "type": "file"
+                    }
+                },
+                "type": "object"
+            },
+            "RoleInfo": {
+                "title": "edit role",
+                "description": "edit user role ",
+                "properties": {
+                    "can_add_user": {
+                        "type": "integer"
+                    },
+                    "can_delete_user": {
+                        "type": "integer"
+                    },
+                    "can_update_user": {
+                        "type": "integer"
+                    },
+                    "can_update_password_user": {
+                        "type": "integer"
+                    },
+                    "can_add_college": {
+                        "type": "integer"
+                    },
+                    "can_delete_college": {
+                        "type": "integer"
+                    },
+                    "can_update_college": {
+                        "type": "integer"
+                    },
+                    "can_add_department": {
+                        "type": "integer"
+                    },
+                    "can_delete_department": {
+                        "type": "integer"
+                    },
+                    "can_update_department": {
+                        "type": "integer"
+                    },
+                    "can_add_acceptance_channel": {
+                        "type": "integer"
+                    },
+                    "can_delete_acceptance_channel": {
+                        "type": "integer"
+                    },
+                    "can_update_acceptance_channel": {
+                        "type": "integer"
+                    },
+                    "can_add_student": {
+                        "type": "integer"
+                    },
+                    "can_update_student": {
+                        "type": "integer"
+                    },
+                    "can_delete_student": {
+                        "type": "integer"
+                    },
+                    "can_add_specialty": {
+                        "type": "integer"
+                    },
+                    "can_delete_specialty": {
+                        "type": "integer"
+                    },
+                    "can_update_specialty": {
+                        "type": "integer"
+                    },
+                    "can_add_committees": {
+                        "type": "integer"
+                    },
+                    "can_update_committees": {
+                        "type": "integer"
+                    },
+                    "can_add_commands": {
+                        "type": "integer"
+                    },
+                    "can_update_commands": {
+                        "type": "integer"
+                    },
+                    "can_delete_commands": {
+                        "type": "integer"
+                    },
+                    "can_make_trashed_action": {
+                        "type": "integer"
+                    },
+                    "super_admin": {
+                        "type": "integer"
+                    }
+                },
+                "type": "object"
+            },
+            "StoreUsers": {
+                "title": "Store new User",
+                "description": "store new user",
+                "properties": {
+                    "name": {
+                        "type": "string"
+                    },
+                    "phone": {
+                        "type": "string"
+                    },
+                    "email": {
+                        "type": "string"
+                    },
+                    "expire_date": {
+                        "type": "string"
+                    },
+                    "password": {
+                        "type": "string"
+                    }
+                },
+                "type": "object"
+            },
+            "UpdateStatus": {
+                "title": "update status user",
+                "description": "update status user",
+                "required": [
+                    "status"
+                ],
+                "properties": {
+                    "status": {
+                        "description": "active = 1 , unactive =0",
+                        "type": "integer"
+                    }
+                },
+                "type": "object"
+            },
+            "UpdateUsers": {
+                "title": "Update  User  Info from Admin",
+                "description": "just Admin can make this faction",
+                "required": [
+                    "name",
+                    "phone",
+                    "email",
+                    "userRole"
+                ],
+                "properties": {
+                    "name": {
+                        "type": "string"
+                    },
+                    "phone": {
+                        "type": "string"
+                    },
+                    "email": {
+                        "type": "string"
+                    },
+                    "password": {
+                        "type": "string"
+                    },
+                    "expire_date": {
+                        "type": "string"
+                    },
+                    "userRole": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/RoleInfo"
+                        }
+                    },
+                    "status": {
+                        "description": "active = 1 , unactive =0",
+                        "type": "integer"
+                    }
+                },
+                "type": "object"
+            },
+            "changeImage": {
+                "title": "editImageProfile",
+                "description": "edit user image profile",
+                "properties": {
+                    "image": {
+                        "description": "image profile",
+                        "type": "file"
+                    }
+                },
+                "type": "object"
+            }
+        },
+        "securitySchemes": {
+            "user": {
+                "type": "http",
+                "name": "user",
+                "in": "header",
+                "bearerFormat": "JWT",
+                "scheme": "bearer"
+            }
+        }
+    },
+    "tags": [
+        {
+            "name": "Acceptance Channels",
+            "description": "Acceptance Channels"
+        },
+        {
+            "name": "Auth",
+            "description": "Auth"
+        },
+        {
+            "name": "Colleges",
+            "description": "Colleges"
+        },
+        {
+            "name": "Commands",
+            "description": "Commands"
+        },
+        {
+            "name": "Departments",
+            "description": "Departments"
+        },
+        {
+            "name": "DiscussionCommittees",
+            "description": "DiscussionCommittees"
+        },
+        {
+            "name": "Precise Specialties",
+            "description": "Precise Specialties"
+        },
+        {
+            "name": "Programs",
+            "description": "Programs"
+        },
+        {
+            "name": "Public Specialties",
+            "description": "Public Specialties"
+        },
+        {
+            "name": "Students",
+            "description": "Students"
+        },
+        {
+            "name": "Users",
+            "description": "Users"
+        }
+    ]
+}
